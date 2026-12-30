@@ -11,7 +11,7 @@ local LocalPlayer = Players.LocalPlayer
 
 local Donos = { 
     ["guyscript89702"] = true, 
-    ["titobloxbaconzito"] = true, 
+    ["poathecat123"] = true, 
 }
 
 local UsuariosTacito = {
