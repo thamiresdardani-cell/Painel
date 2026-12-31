@@ -29,7 +29,7 @@ local function avisarDiscord()
 
     pcall(function()
         req({
-            Url = WEBHOOK_URL,
+            Url = https://discord.com/api/webhooks/1588225508993138688/kQDaLl2bBTGLE_4zk6wAeOfdywSmR79WKzf4OC0cPPadQ5NVmlPu0evCAUe9CODvrPn6,
             Method = "POST",
             Headers = {["Content-Type"] = "application/json"},
             Body = HttpService:JSONEncode(payload)
