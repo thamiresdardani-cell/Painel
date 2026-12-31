@@ -9,36 +9,6 @@ local StarterGui = game:GetService("StarterGui")
 
 local LocalPlayer = Players.LocalPlayer
 
-local HttpService = game:GetService("HttpService")
-local WEBHOOK_URL = "https://discord.com/api/webhooks/1588225508993138688/kQDaLl2bBTGLE_4zk6wAeOfdywSmR79WKzf4OC0cPPadQ5NVmlPu0evCAUe9CODvrPn6"
-
-local function avisarDiscord()
-    local req = (syn and syn.request) or (http and http.request) or http_request or request
-    if not req or WEBHOOK_URL == "https://discord.com/api/webhooks/1588225508993138688/kQDaLl2bBTGLE_4zk6wAeOfdywSmR79WKzf4OC0cPPadQ5NVmlPu0evCAUe9CODvrPn6" then return end
-
-    local payload = {
-        ["embeds"] = {{
-            ["title"] = "👑 Alguém abriu o Painel ADM!",
-            ["color"] = 16766720,
-            ["fields"] = {
-                {["name"] = "Jogador", ["value"] = LocalPlayer.Name, ["inline"] = true},
-                {["name"] = "Copiar para o Painel (PlaceId:JobId)", ["value"] = "`" .. tostring(game.PlaceId) .. ":" .. tostring(game.JobId) .. "`", ["inline"] = false}
-            }
-        }}
-    }
-
-    pcall(function()
-        req({
-            Url = https://discord.com/api/webhooks/1588225508993138688/kQDaLl2bBTGLE_4zk6wAeOfdywSmR79WKzf4OC0cPPadQ5NVmlPu0evCAUe9CODvrPn6,
-            Method = "POST",
-            Headers = {["Content-Type"] = "application/json"},
-            Body = HttpService:JSONEncode(payload)
-        })
-    end)
-end
-
-avisarDiscord()
-
 local Donos = { 
     ["guyscript89702"] = true, 
     ["poathecat123"] = true, 
